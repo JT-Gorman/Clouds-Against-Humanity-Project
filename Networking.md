@@ -1,5 +1,6 @@
 # Networking
 **Zero Trust Network Architecture (ZTNA)** - answers the question, "Right now, is this person allowed to reach this host on this port? \
+<img width="2400" height="1059" alt="image" src="https://github.com/user-attachments/assets/f78fad3a-1d79-43a7-82f3-f9ac4538176d" /> \
 **Remote Access VPN** - is this person allowed on the network?
 
 <img width="2400" height="288" alt="image" src="https://github.com/user-attachments/assets/a5c5e795-abc1-4c9b-91f0-a53e5915b95e" />
@@ -38,9 +39,3 @@ If you put the two issues listed above together, they form the real problem
 ### Analogy to Remember 
 **VPN** - getting a keycard at the front desk that opens the lobby and every locked door inside
 **ZTNA** - a keycard that only grants you access to the one room you have a reason to be in AND the building's entrance is not visible from the street
-
-### ZTNA
-<img width="2400" height="1059" alt="image" src="https://github.com/user-attachments/assets/f78fad3a-1d79-43a7-82f3-f9ac4538176d" />
-
-
-
