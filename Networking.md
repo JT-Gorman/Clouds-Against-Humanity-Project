@@ -85,6 +85,19 @@ An address gets that packet to the correct machine
 - A machine with no listening programs reachable from the internet has nothing to attack from the internet
 
 ## TCP and UDP
+Are the two main transport protocols, each designed for different reliability and performance requirements
+- TCP is a connection oriented protocol that guarantees reliable, ordered delivery best suited for accuracy critical applications
+- UDP is a connectionless protocol that prioritizes speed over reliability ideal for real-time. latency sensitive applications
+
+| TCP | UDP |
+|----------------------------------------------|----------------------------------------------|
+|Connection-oriented uses a three way handshake | Connectionless, no handshake |
+| Guarantees reliable data delivery | Does not guarantee reliable data delivery |
+| Slower due to higher overhead | Faster with minimal overhead |
+| Does not support broadcasting or multicasting | Supports broadcasting and multicasting |
+| Used by HTTP, HTTPS, FTP, SMTP | Used by DNS, DHCP, VoIP, streaming |
+
+**TCP (Transmission Control Protocol)** - 
 
 ## Subnetting
 
