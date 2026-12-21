@@ -39,4 +39,5 @@ If you put the two issues listed above together, they form the real problem
 
 ### Analogy to Remember 
 **VPN** - getting a keycard at the front desk that opens the lobby and every locked door inside
+
 **ZTNA** - a keycard that only grants you access to the one room you have a reason to be in AND the building's entrance is not visible from the street
