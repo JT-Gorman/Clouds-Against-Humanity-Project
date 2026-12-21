@@ -3,7 +3,8 @@
 1. [ZTNA and VPNs](#ztna-and-vpns)
 2. [CIDR Notation](#cidr-notation)
 3. [Ports and Listening](#ports-and-listening)
-4. [TCP and UDP](tcp-and-udp)
+4. [TCP and UDP](#tcp-and-udp)
+5. [Subnetting](#subnetting)
 
 ## ZTNA and VPNs
 
