@@ -59,9 +59,10 @@ Example: 192.168.1.0/24
 - First address identifies the network and the last is the broadcast
 
 The bigger the number after the slash, the smaller the range \
-CIDR | Subnet mask | Total addresses
-/8	| 255.0.0.0 | 16,777,216
-/16 | 255.255.0.0 | 65,536
-/24 |	255.255.255.0 | 256
-/28 |	255.255.255.240 | 16
-/32 |	255.255.255.255 | 1 (a single host)
+| CIDR | Subnet mask | Total addresses |
+|------|-------------|-----------------|
+| /8 | 255.0.0.0 | 16,777,216 |
+| /16 | 255.255.0.0 | 65,536 |
+| /24 | 255.255.255.0 | 256 |
+| /28 | 255.255.255.240 | 16 |
+| /32 | 255.255.255.255 | 1 (a single host) |
