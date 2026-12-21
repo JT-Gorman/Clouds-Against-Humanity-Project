@@ -1,5 +1,5 @@
 # Networking
-**Zero Trust Network Architecture (ZTNA)** - answers the question, "Right now, is this person allowed to reach this host on this port?
+**Zero Trust Network Architecture (ZTNA)** - answers the question, "Right now, is this person allowed to reach this host on this port? /n
 **Remote Access VPN** - is this person allowed on the network?
 
 <img width="2400" height="288" alt="image" src="https://github.com/user-attachments/assets/a5c5e795-abc1-4c9b-91f0-a53e5915b95e" />
