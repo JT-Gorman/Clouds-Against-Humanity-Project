@@ -5,6 +5,8 @@
 3. [Ports and Listening](#ports-and-listening)
 4. [TCP and UDP](#tcp-and-udp)
 5. [Subnetting](#subnetting)
+6. [Firewalls](#firewalls)
+7. [VPCs](#vpcs)
 
 ## ZTNA and VPNs
 
@@ -86,8 +88,8 @@ An address gets that packet to the correct machine
 
 ## TCP and UDP
 Are the two main transport protocols, each designed for different reliability and performance requirements
-- TCP is a connection oriented protocol that guarantees reliable, ordered delivery best suited for accuracy critical applications
-- UDP is a connectionless protocol that prioritizes speed over reliability ideal for real-time. latency sensitive applications
+- **TCP** is a connection oriented protocol that guarantees reliable, ordered delivery best suited for accuracy critical applications
+- **UDP** is a connectionless protocol that prioritizes speed over reliability ideal for real-time. latency sensitive applications
 
 | TCP | UDP |
 |----------------------------------------------|----------------------------------------------|
@@ -97,7 +99,6 @@ Are the two main transport protocols, each designed for different reliability an
 | Does not support broadcasting or multicasting | Supports broadcasting and multicasting |
 | Used by HTTP, HTTPS, FTP, SMTP | Used by DNS, DHCP, VoIP, streaming |
 
-**TCP (Transmission Control Protocol)** - 
 
 ## Subnetting
 
@@ -138,11 +139,66 @@ Say your phone (192.168.1.166) reaches out to your TV (192.168.1.167). Your phon
 Now say your phone reaches out to Netflix (3.225.92.8). Your phone will look at the network address portion, see it does not fall on the same network so then it reaches out to the **Default Gateway**.
 - **Default Gateway**: is the node that forwards packets from the source to another network when the host/router does not know where the destination is present
    - The default gateway is either a router or firewall with routing setup on it
+ 
+## Firewalls
+
+### What is a Firewall
+A firewall is a list of rules that decides which packets can and cannot pass. Each rule on the firewall says a direction, a protocol, a port or range, and a source or destination.
+
+Anything no rule allows is dropped silently (the sender never hears back)
+
+On your home network, your firewall is in your router and is typically left alone. In the cloud, it is something that can be created and attached
+
+### Connections
+Connections are either inbound or outbound
+- Inbound: someone else initiated it
+- Outbound: we initiated it
+
+For example, your laptop initiates a request to Google (outbound request) and receives a reply back from that same connection. The web is built on outbound connections. Your laptop did not need to receive a inbound connection in order to browse the web, instead it was the one who initiated the request.
+
+Your home router relies on this type of interaction. It allows anything outbound and blocks everything inbound
+
+## Stateful Firewall
+
+**Stateful Firewall** - is a firewall that remembers the connections that were allowed out. It does this so it can let the replies back in without an explicit inbound rule
+- For DigitalOcean's Cloud firewalls, they are stateful for replies
+- However, a stateful firewall still needs an explicit outbound rule before a machine can start a new connection
+   - Replies are free but new connections in either direction need a rule 
+
+This project uses DigitalOcean's cloud firewall, which sits outside the machine, in the provider's network
+- Why is this important?
+   - Sitting outside the machine, means it works even if the machine's own software is misconfigured, and the machine cannot turn it off from the inside
+
+DigitalOcean's Baseline firewall
+- Inbound: no rules at all. Nothing from anywhere on any port
+- Outbound: five narrow rules - TCP 443 (HTTPS, for the Twingate controller and package downloads), TCP 80 (Ubuntu package mirrors), TCP and UDP 53 (DNS), UDP 123 (time sync). No "allow all".
+
+### How can a machine with zero inbound rules still work?
+Diagram from the repo:
+
+<img width="1568" height="323" alt="image" src="https://github.com/user-attachments/assets/c19b69e5-469b-40bf-980f-a99f9518848e" />
 
 
+**Explanation**
+The firewall blocks connections started from outside, not replies on connections the droplet started itself
 
+1. **The droplet calls out first** - the connector programs connects to Twingate and keeps that connection open
+2. **You call out too** - your laptop connects to Twingate
+3. **Twingate matches you up** - checks that you are allowed to reach that machine on that port
+4. **You use the open path** - your SSH traffic goes to the connector, which passes it on to the SSH on the droplet
+5. **Strangers get nothing** - the firewall will drop any new connections that are attempted to start by strangers or bots
 
+## VPC
 
+A **VPC** is a virtual private network hosted in the cloud that you determine the range of. Every droplet/VM you create in it receives its own private address from that range in addition to its public one. Machines in the same VPC can talk to each other over their private addresses without the traffic ever leaving the datacenter
 
+**Two key notes about VPCs**
+1. The provider's firewall applies within the VPC too. In DigitalOcean, in order for two droplets on the same VPC to talk to each other, a firewall rule must allow it. This is put in place so that a compromised machine cannot move laterally to another machine
+2. The range of your VPC cannot overlap with anything it will connect to. When you want to connect back to your homelab, you cannot do so using the same address range or overlap of the same range. This is why it is crucial to pick a range that no one else in your network will use
 
+### North-South & East-West
+North-south traffic is traffic between your network and the internet
+- Home routers only filter north-south traffic
+  
+East-west traffic is traffic between machines on your network (lateral)
 
