@@ -29,7 +29,7 @@ If you put the two issues listed above together, they form the real problem
 - Listens on a public port and accepts packets from everyone
 - Grants a network route to a subnet
 - Validates the user 
-- Can reach apps whether authorized or unauthorized on the network \
+- Can reach apps whether authorized or unauthorized on the network 
 
 **ZTNA**
 - Typically uses outbound only connections from the app side to a broker, eliminating the inbound listener to scan
