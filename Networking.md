@@ -1,6 +1,7 @@
 # Networking
 ## Table of Contents
 1. [ZTNA and VPNs](#ztna-and-vpns)
+2. [CIDR Notation] (#cidr-notation)
 
 ## ZTNA and VPNs
 
@@ -47,3 +48,20 @@ If you put the two issues listed above together, they form the real problem
 
 **ZTNA** - a keycard that only grants you access to the one room you have a reason to be in AND the building's entrance is not visible from the street
 
+## CIDR Notation
+
+**CIDR Notation** - is a short way of writing an IP address range \
+Example: 192.168.1.0/24
+- The first 24 of 32 bits identify the network
+- This leaves 8 bits for hosts
+- Meaning hosts can cover 192.168.1.0 - 192.168.1.255
+- 256 addresses in which 254 of them are usable
+- First address identifies the network and the last is the broadcast
+
+The bigger the number after the slash, the smaller the range \
+CIDR	Subnet mask	Total addresses
+/8	255.0.0.0	16,777,216
+/16	255.255.0.0	65,536
+/24	255.255.255.0	256
+/28	255.255.255.240	16
+/32	255.255.255.255	1 (a single host)
