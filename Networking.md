@@ -188,7 +188,7 @@ The firewall blocks connections started from outside, not replies on connections
 4. **You use the open path** - your SSH traffic goes to the connector, which passes it on to the SSH on the droplet
 5. **Strangers get nothing** - the firewall will drop any new connections that are attempted to start by strangers or bots
 
-## VPC
+## VPCs
 
 A **VPC** is a virtual private network hosted in the cloud that you determine the range of. Every droplet/VM you create in it receives its own private address from that range in addition to its public one. Machines in the same VPC can talk to each other over their private addresses without the traffic ever leaving the datacenter
 
