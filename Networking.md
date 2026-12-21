@@ -1,8 +1,8 @@
 # Networking
 ## Table of Contents
-1. [ZTNA and VPNs](**Zero Trust Network Architecture (ZTNA)**)
+1. [ZTNA and VPNs](##**Zero Trust Network Architecture (ZTNA)**)
 
-**Zero Trust Network Architecture (ZTNA)** - answers the question, "Right now, is this person allowed to reach this host on this port? \
+##**Zero Trust Network Architecture (ZTNA)** - answers the question, "Right now, is this person allowed to reach this host on this port? \
 <img width="2400" height="1059" alt="image" src="https://github.com/user-attachments/assets/f78fad3a-1d79-43a7-82f3-f9ac4538176d" /> \
 **Remote Access VPN** - is this person allowed on the network?
 
