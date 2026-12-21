@@ -2,6 +2,8 @@
 ## Table of Contents
 1. [ZTNA and VPNs](#ztna-and-vpns)
 2. [CIDR Notation](#cidr-notation)
+3. [Ports and Listening](#ports-and-listening)
+4. [TCP and UDP](tcp-and-udp)
 
 ## ZTNA and VPNs
 
@@ -66,3 +68,67 @@ Example: 192.168.1.0/24
 | /24 | 255.255.255.0 | 256 |
 | /28 | 255.255.255.240 | 16 |
 | /32 | 255.255.255.255 | 1 (a single host) |
+
+## Ports and Listening
+
+A port gets a packet to the correct program on the machine \
+An address gets that packet to the correct machine 
+
+**Programs and Ports**
+- A program that wants to receive connections listens on a port
+- Conventional ports such as 22 (SSH), 80 & 443 (web traffic)
+- Nothing listens on a port unless a program asks to
+- A port nobody is listening on is closed
+
+**An attacker can only talk to a program that is listening**
+- A machine with no listening programs reachable from the internet has nothing to attack from the internet
+
+## TCP and UDP
+
+## Subnetting
+
+**Subnetting** - is the process of dividing a network into smaller networks called subnets
+
+**Why subnet?**
+Subnetting allows admins to separate a network into smaller networks to improve security, improve performance, andallow for efficient IP address usage 
+- **Security:** creates boundaries where admins can control traffic
+- **Performance:** limits how far broadcast traffic travels
+- **Efficiency:** sizes each address range to what is actually needed
+- 
+For example, you may not want HR on the same subnet as IT, so you give each department its own subnet. Broadcast traffic stays within each one, while traffic between them passes through a router or firewall, where rules decide what is allowed.
+
+[**Subnetting Hack**](https://youtu.be/5WfiTHiU4x8?si=dwpem_onFrTUJAWf)
+
+Notes from [**Subnetting Hack**](https://youtu.be/5WfiTHiU4x8?si=dwpem_onFrTUJAWf)
+
+**IP: 192.168.1.166**
+**Subnet Mask: 255.255.255.0**
+- Each number separated by a dot is called an Octet
+- This subnet mask tells us that the first three numbers in out IP (192.168.1) will stay the same. Looking at the chart from earlier, this tells us that there is 256 available hosts in this network
+- 255 tells us the number won't change
+   - So the first three numbers of our IP (192.168.1) won't change
+   - This is called the **Network Portion**
+- 0 tells us this number can change
+   - This is called the **Host Portion**
+- There are always three IP addresses that are reserved:
+   1. The first IP in your network, the **network address** (in this case - 192.168.1.0)
+   2. The last IP in your network, the **broadcast address** (in this case - 192.168.1.255)
+   3. The default gateway, the router 
+
+**Analogy** \
+Think of the **Network Portion** as the street name and the **Host Portion** as the house number
+- Example: 123 Sesame Street
+
+Say your phone (192.168.1.166) reaches out to your TV (192.168.1.167). Your phone will look at the TV's network portion of the IP to see if it is in the same network which it is. Then reaches out to that address.
+
+Now say your phone reaches out to Netflix (3.225.92.8). Your phone will look at the network address portion, see it does not fall on the same network so then it reaches out to the **Default Gateway**.
+- **Default Gateway**: is the node that forwards packets from the source to another network when the host/router does not know where the destination is present
+   - The default gateway is either a router or firewall with routing setup on it
+
+
+
+
+
+
+
+
