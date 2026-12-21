@@ -30,6 +30,7 @@ If you put the two issues listed above together, they form the real problem
 - Grants a network route to a subnet
 - Validates the user 
 - Can reach apps whether authorized or unauthorized on the network \
+
 **ZTNA**
 - Typically uses outbound only connections from the app side to a broker, eliminating the inbound listener to scan
 - Grants access to specific applications, evaluated per request
