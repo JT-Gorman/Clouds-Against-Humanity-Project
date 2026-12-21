@@ -58,7 +58,7 @@ Example: 192.168.1.0/24
 - 256 addresses in which 254 of them are usable
 - First address identifies the network and the last is the broadcast
 
-The bigger the number after the slash, the smaller the range \
+**The bigger the number after the slash, the smaller the range** 
 | CIDR | Subnet mask | Total addresses |
 |------|-------------|-----------------|
 | /8 | 255.0.0.0 | 16,777,216 |
