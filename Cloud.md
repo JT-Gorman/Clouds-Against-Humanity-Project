@@ -49,6 +49,7 @@ In simple words, the Cloud is a group of computers accessed through the internet
      2. A token is the most important thing in your environment. Specifically, a user with a write-capable token. A write capable token allows a user to delete every machine or create as many machines as they want
 
 6. Defining Responsibility
+
 | The Provider | You |
 | ------------------------------------|------------------------------------|
 |The physical aspects - the building, power, cooling, physical security | What ports your firewall opens | 
