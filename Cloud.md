@@ -48,7 +48,7 @@ In simple words, the Cloud is a group of computers accessed through the internet
      1. Since everything is a API call, everything can be written down as code and run by a program - Infrastructure as Code (IaC)
      2. A token is the most important thing in your environment. Specifically, a user with a write-capable token. A write capable token allows a user to delete every machine or create as many machines as they want
 
-6. Defining Responsibility
+### Defining Responsibility
 
 | The Provider | You |
 | ------------------------------------|------------------------------------|
@@ -57,6 +57,7 @@ In simple words, the Cloud is a group of computers accessed through the internet
 | Keeping tenants separated | Permissions - who can do what and how |
 | The network between datacenters | Secret management |
 | API and console security | Account security - password, MFA, and tokens |
+
 
 
 
