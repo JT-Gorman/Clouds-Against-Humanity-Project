@@ -1,4 +1,7 @@
 # Networking
+
+https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Subnets-NAT-and-Firewalls-By-Hand#addresses-and-cidr-by-hand 
+
 ## Table of Contents
 1. [Private and Public](#private-and-public)
 2. [ZTNA and VPNs](#ztna-and-vpns)
