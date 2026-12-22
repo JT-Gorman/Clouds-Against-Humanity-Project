@@ -14,3 +14,13 @@ In simple words, the Cloud is a group of computers accessed through the internet
 **Hypervisor** - is the software on a physical server that splits it into VMs
 - Carves the server into slices and runs a separate OS in each
 - Each slice is a VM and each slice does not know it is sharing; only sees one computer
+
+## Rule One of the Cloud
+1. You receive a public address right away
+   - At home your machine has a private address that only works inside your network and nothing is forwarded to you unless you tell it to
+   - In DigitalOcean, a droplet is the opposite. You are assigned a public IP right away and you cannot turn that off
+   - Automated scanners around the internet will have probed it and if SSH is listening with a password, password cracking would start right away
+   - **The first job**: lock things down
+   - Start with zero inbound rules attached to every droplet
+   - [How would a machine work with zero inbound rules?](https://github.com/JT-Gorman/Clouds-Against-Humanity-Project/blob/main/Networking.md#how-can-a-machine-with-zero-inbound-rules-still-work)
+   
