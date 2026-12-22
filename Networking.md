@@ -1,12 +1,15 @@
 # Networking
 ## Table of Contents
-1. [ZTNA and VPNs](#ztna-and-vpns)
-2. [CIDR Notation](#cidr-notation)
-3. [Ports and Listening](#ports-and-listening)
-4. [TCP and UDP](#tcp-and-udp)
-5. [Subnetting](#subnetting)
-6. [Firewalls](#firewalls)
-7. [VPCs](#vpcs)
+1. [Private and Public](#private-and-public)
+2. [ZTNA and VPNs](#ztna-and-vpns)
+3. [CIDR Notation](#cidr-notation)
+4. [Ports and Listening](#ports-and-listening)
+5. [TCP and UDP](#tcp-and-udp)
+6. [Subnetting](#subnetting)
+7. [Firewalls](#firewalls)
+8. [VPCs](#vpcs)
+
+## Private and Public
 
 ## ZTNA and VPNs
 
