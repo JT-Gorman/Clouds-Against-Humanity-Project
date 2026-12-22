@@ -10,6 +10,15 @@
 8. [VPCs](#vpcs)
 
 ## Private and Public
+There are two kinds of IP addresses, public and private
+**Private addresses** - an internal address given within a LAN. This allows devices within the LAN to communicate with each other internally. They are not reachable from the internet and are assigned by a router or a DHCP server
+   - Come from three reserved ranges:
+      - 10.x.x.x
+      - 172.16.x.x
+      - 172.31.x.x
+      - 192.168.x.x
+
+**Public Addresses** - an IP address used to communicate externally over the internet from a LAN. They are assigned typically by an ISP. They have two types - dynamic (changeable) and static (fixed)
 
 ## ZTNA and VPNs
 
