@@ -45,7 +45,7 @@ An address such as 192.168.1.0 is four octets
 Ex:11000000.10101000.00000001.00010101
 
 1 = "on"\
-0 = "off"\
+0 = "off"
 
 128 = 1 "on"\
 64 = 1 "on"\
