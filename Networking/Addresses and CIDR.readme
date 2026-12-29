@@ -1,8 +1,0 @@
-# Addresses
-Internet Protocol (IP), assigns a unique address to each device within a network. This enables the device to communicate over the internet.\n
-There are two main protocols:
-
-1. IPv4 - before IPv6, uses 32 bit addresses. Provides over 4.3 billion unique addresses, most of which are nearly taken
-2. IPv6 - after IPv4, uses 128-bit addresses. Offers a larger address space to overcome the IPv4 addresses being taken
-
-# CIDR
