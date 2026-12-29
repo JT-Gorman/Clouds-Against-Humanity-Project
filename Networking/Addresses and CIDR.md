@@ -35,5 +35,6 @@ An address such as 192.168.1.0 is four octets
 
 ## [NetworkChuck Subnetting Video](https://youtu.be/2-i5x8KCfII?si=Ul-AafFVdMpTlDHA)
 1. Build the chart
+   
 | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
 |-----|----|----|----|---|---|---|---|
