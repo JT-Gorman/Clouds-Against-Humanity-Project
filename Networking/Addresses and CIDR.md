@@ -8,6 +8,23 @@ There are two main protocols:
 # Classless Inter Domain Routing (CIDR)
 Typically just referred to as CIDR, is a notation that writes an IP range as an address, slash, and the number of leading bits fixed as the network portion.
 
+**CIDR Notation** - is a short way of writing an IP address range \
+Example: 192.168.1.0/24
+- The first 24 of 32 bits identify the network
+- This leaves 8 bits for hosts
+- Meaning hosts can cover 192.168.1.0 - 192.168.1.255
+- 256 addresses in which 254 of them are usable
+- First address identifies the network and the last is the broadcast
+
+**The bigger the number after the slash, the smaller the range** 
+| CIDR | Subnet mask | Total addresses |
+|------|-------------|-----------------|
+| /8 | 255.0.0.0 | 16,777,216 |
+| /16 | 255.255.0.0 | 65,536 |
+| /24 | 255.255.255.0 | 256 |
+| /28 | 255.255.255.240 | 16 |
+| /32 | 255.255.255.255 | 1 (a single host) |
+
 Ex: 192.168.1.0/24
 - The first 24 bits are the network
 - Leaving 8 bits for hosts
