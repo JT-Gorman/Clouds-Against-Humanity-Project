@@ -30,11 +30,78 @@ An address such as 192.168.1.0 is four octets
    - **Host Bits** = 32 - prefix
 2. Get the addresses
    - **Addresses** = 2 to the power of the **host bits**
-3. Block size
+3. **Block size**
    -
 
 ## [NetworkChuck Subnetting Video](https://youtu.be/2-i5x8KCfII?si=Ul-AafFVdMpTlDHA)
-1. Build the chart
+### Translating Bits to Addresses
+1. Build the Chart
    
-| 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
-|-----|----|----|----|---|---|---|---|
+| 128 | 64  | 32  | 16  | 8   | 4   | 2   | 1   |
+|-----|-----|-----|-----|-----|-----|-----|-----|
+| 2^7 | 2^6 | 2^5 | 2^4 | 2^3 | 2^2 | 2^1 | 2^0 |
+
+2. Line Up Bits With the Chart
+Ex:11000000.10101000.00000001.00010101
+
+1 = "on"
+0 = "off"
+
+128 = 1 "on"
+64 = 1 "on"
+32 = 0 "off"
+16 = 0 "off"
+8 = 0 "off"
+4 = 0 "off"
+2 = 0 "off"
+1 = 0 "off"
+
+3. Add the Numbers that Were "On"
+129 + 64 = 192
+
+First part of the address is 192
+
+Translate the rest of the address: 192.168.1.21
+
+### Translating Decimal to Binary
+1. Use the Chart
+
+| 128 | 64  | 32  | 16  | 8   | 4   | 2   | 1   |
+|-----|-----|-----|-----|-----|-----|-----|-----|
+| 2^7 | 2^6 | 2^5 | 2^4 | 2^3 | 2^2 | 2^1 | 2^0 |
+
+Address: 172.16.34.3
+
+2. Start subtracting
+Can you subtract 128 from 172? Yes, subtract
+- 172 - 128 = 44
+
+172 is now "on"
+- 1 
+
+Can you subtract 44 from 64? No, so it is "off"
+- 0
+
+Can you subtract 44 from 32? Yes, so it is "on"
+- 44 - 32 = 12
+- 1
+
+Can you subtract 12 from 16? No, so it is "off"
+- 0
+
+Can you subtract 12 from 8? Yes, so it is "on"
+- 12 - 8 = 4
+- 1
+
+Can you subtract 4 from 4? Yes, so it is "on"
+- 4 - 4 = 0
+- 1
+
+Can't subtract 0 from 2 or 1 so they will be "off"
+- 0
+- 0
+
+3. Translate to Binary
+172.16.34.3 = 10101100
+
+
